@@ -1,0 +1,17 @@
+# SQLite database file (auto-generated)
+/database/students.db
+/database/*.db-shm
+/database/*.db-wal
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
